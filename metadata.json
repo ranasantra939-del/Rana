@@ -1,0 +1,6 @@
+{
+  "name": "Rana Calculator",
+  "description": "A lightning-fast, sleek, and feature-rich calculator for all your daily and advanced mathematical calculations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
